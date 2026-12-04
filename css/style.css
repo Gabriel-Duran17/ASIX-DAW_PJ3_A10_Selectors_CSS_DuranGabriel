@@ -78,6 +78,7 @@ table{
   align-items: center;
   border: 1px solid darkcyan;
   font-size: large;
+
 }
 .grey{
   background-color: rgb(212, 210, 210);
@@ -88,8 +89,5 @@ th{
 td.select{
   text-decoration: underline;
   font-style: italic;
-  font-size: large;
-}
-td{
   font-size: large;
 }
